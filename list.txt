@@ -1,0 +1,97 @@
+pipelines/agents/label_node_pipeline.groovy|Create A Pipeline targeting a labeled Linux build agent node
+pipelines/agents/any_agent_pipeline.groovy|Create A Pipeline using flexible agent assignment across stages
+pipelines/stages/build_test_deploy_pipeline.groovy|Create A Multi-stage pipeline separating build, unit test, and deploy stages
+pipelines/stages/parallel_tests_pipeline.groovy|Create A Pipeline running unit and integration tests in parallel branches
+pipelines/stages/conditional_branch_pipeline.groovy|Create A Pipeline executing deployment stages only on the main branch
+pipelines/stages/input_approval_pipeline.groovy|Create A Pipeline pausing for manual approval before production deployment
+pipelines/stages/fail_fast_parallel_pipeline.groovy|Create A Parallel stage block configured with failFast true
+pipelines/credentials/username_password_pipeline.groovy|Create A Pipeline binding username and password credentials securely
+pipelines/credentials/secret_text_token_pipeline.groovy|Create A Pipeline injecting a secret API token as an environment variable
+pipelines/credentials/ssh_key_git_pipeline.groovy|Create A Pipeline using an SSH private key credential for Git operations
+pipelines/credentials/file_credential_pipeline.groovy|Create A Pipeline binding a secret config file into the workspace
+pipelines/notifications/post_status_pipeline.groovy|Create A Pipeline with post blocks for always, success, failure, and cleanup
+pipelines/notifications/slack_alert_pipeline.groovy|Create A Pipeline sending build status notifications to a Slack channel
+pipelines/notifications/email_failure_pipeline.groovy|Create A Pipeline sending email alerts when a build fails
+pipelines/artifacts/archive_junit_pipeline.groovy|Create A Pipeline archiving build artifacts and publishing JUnit test results
+pipelines/artifacts/stash_unstash_pipeline.groovy|Create A Pipeline stashing compiled binaries and unstashing on another agent
+pipelines/artifacts/fingerprint_builds_pipeline.groovy|Create A Pipeline fingerprinting artifacts to track upstream and downstream builds
+pipelines/triggers/scm_poll_pipeline.groovy|Create A Pipeline configured with periodic SCM polling triggers
+pipelines/triggers/cron_nightly_pipeline.groovy|Create A Pipeline scheduled via cron syntax for nightly builds
+pipelines/triggers/upstream_job_pipeline.groovy|Create A Pipeline triggered automatically after an upstream job succeeds
+pipelines/timeouts/stage_timeout_retry_pipeline.groovy|Create A Pipeline enforcing stage timeouts and automatic retry on transient failure
+pipelines/timeouts/build_discarder_pipeline.groovy|Create A Pipeline configuring build log rotation and artifact retention
+java/maven/maven_build_pipeline.groovy|Create A Maven pipeline running clean, test, and package phases
+java/maven/maven_sonar_pipeline.groovy|Create A Maven pipeline executing static code analysis with SonarQube
+java/maven/maven_settings_pipeline.groovy|Create A Maven pipeline using a custom settings.xml config file provider
+java/gradle/gradle_build_pipeline.groovy|Create A Gradle pipeline building and testing a JVM application
+java/gradle/gradle_cache_pipeline.groovy|Create A Gradle pipeline preserving dependency caches across builds
+nodejs/npm/npm_ci_test_pipeline.groovy|Create A Node.js pipeline installing dependencies with npm ci and running tests
+nodejs/npm/lint_audit_pipeline.groovy|Create A Node.js pipeline running ESLint checks and dependency audit
+python/pytest/python_venv_pytest_pipeline.groovy|Create A Python pipeline setting up a virtual environment and running pytest
+python/linting/ruff_flake8_pipeline.groovy|Create A Python pipeline running code style and static lint checks
+containers/docker/docker_build_push_pipeline.groovy|Create A Docker pipeline building and pushing tagged container images
+containers/docker/multi_arch_build_pipeline.groovy|Create A Docker buildx pipeline targeting multiple CPU architectures
+containers/docker/trivy_scan_pipeline.groovy|Create A Container pipeline scanning built images for known vulnerabilities
+containers/podman/podman_build_pipeline.groovy|Create A Rootless Podman pipeline building OCI container images
+kubernetes/deploy/kubectl_apply_pipeline.groovy|Create A Pipeline applying Kubernetes manifests with dry-run validation
+kubernetes/deploy/helm_upgrade_pipeline.groovy|Create A Pipeline upgrading a Helm release with atomic rollback enabled
+kubernetes/deploy/kustomize_release_pipeline.groovy|Create A Pipeline rendering Kustomize overlays per target environment
+openshift/deploy/oc_apply_route_pipeline.groovy|Create An OpenShift pipeline applying manifests and rollout status checks
+openshift/deploy/oc_start_build_pipeline.groovy|Create An OpenShift pipeline triggering a BuildConfig and waiting for completion
+terraform/iac/terraform_plan_pipeline.groovy|Create A Terraform pipeline running init, fmt, validate, and plan
+terraform/iac/terraform_apply_gated_pipeline.groovy|Create A Terraform pipeline applying infrastructure changes after manual approval
+ansible/automation/ansible_playbook_pipeline.groovy|Create An Ansible pipeline running syntax checks and playbook execution
+ansible/automation/ansible_inventory_env_pipeline.groovy|Create An Ansible pipeline selecting environment inventory from build parameters
+shared-libs/usage/shared_library_import_pipeline.groovy|Create A Pipeline importing a Jenkins shared library and calling a global step
+shared-libs/vars/deployHelper.groovy|Create A Shared library global variable script for standardized deployments
+shared-libs/vars/notifyTeam.groovy|Create A Shared library helper sending formatted build summaries
+shared-libs/src/org/acme/PipelineUtils.groovy|Create A Shared library utility class with version string helpers
+parameters/choices/env_target_pipeline.groovy|Create A Parameterized pipeline with choice, string, and boolean parameters
+parameters/dynamic/git_tag_deploy_pipeline.groovy|Create A Deployment pipeline accepting release tag and dry-run parameters
+options/general/timestamps_ansi_pipeline.groovy|Create A Pipeline enabling timestamps, ANSI color output, and quiet checkout
+options/concurrency/disable_concurrent_pipeline.groovy|Create A Pipeline with disableConcurrentBuilds to prevent overlapping runs
+options/lockable/resource_lock_pipeline.groovy|Create A Pipeline locking a shared test environment resource during execution
+environment/vars/computed_env_pipeline.groovy|Create A Pipeline defining environment blocks and dynamic shell variables
+environment/tools/jdk_maven_tools_pipeline.groovy|Create A Pipeline configuring JDK and Maven tool installations via tools block
+scm/git/multibranch_pr_pipeline.groovy|Create A Multibranch pipeline behavior handling pull requests and branches
+scm/git/shallow_clone_pipeline.groovy|Create A Pipeline performing a shallow Git clone with custom branch spec
+testing/coverage/jacoco_coverage_pipeline.groovy|Create A Pipeline publishing code coverage reports and enforcing thresholds
+testing/api/postman_newman_pipeline.groovy|Create A Pipeline executing API regression tests via Newman CLI
+testing/smoke/health_check_pipeline.groovy|Create A Post-deploy pipeline polling service health endpoints with retries
+releases/versioning/semantic_tag_pipeline.groovy|Create A Release pipeline tagging commits and generating release notes
+releases/changelog/git_changelog_pipeline.groovy|Create A Pipeline collecting commit summaries between release tags
+security/secrets/gitleaks_scan_pipeline.groovy|Create A Pipeline scanning repository history for accidentally committed secrets
+security/sast/dependency_check_pipeline.groovy|Create A Pipeline auditing third-party libraries for CVEs
+cleanup/workspace/clean_ws_post_pipeline.groovy|Create A Pipeline cleaning workspace files safely in post cleanup
+cleanup/retention/old_artifacts_pipeline.groovy|Create A Pipeline pruning stale build artifacts older than retention window
+matrix/combinations/os_jdk_matrix_pipeline.groovy|Create A Matrix pipeline testing across multiple OS and JDK combinations
+matrix/axes/browser_node_matrix_pipeline.groovy|Create A Matrix pipeline with exclusion rules for unsupported combinations
+error-handling/catch_error/non_fatal_step_pipeline.groovy|Create A Pipeline using catchError to continue after a non-critical step
+error-handling/unstable/warn_unstable_pipeline.groovy|Create A Pipeline marking builds UNSTABLE when soft checks fail
+error-handling/scripted_try_catch/rollback_on_error_pipeline.groovy|Create A Scripted pipeline with try-catch-finally executing rollback logic
+database/migrations/flyway_migrate_pipeline.groovy|Create A Pipeline running database schema migrations with dry-run checks
+database/migrations/liquibase_update_pipeline.groovy|Create A Pipeline validating and applying database changelogs
+aws/ecs/ecs_task_update_pipeline.groovy|Create A Pipeline registering a new ECS task definition and updating service
+aws/ecr/ecr_login_push_pipeline.groovy|Create A Pipeline authenticating to Amazon ECR and pushing images
+aws/s3/s3_artifact_sync_pipeline.groovy|Create A Pipeline syncing static build assets to an S3 bucket
+linux/systemd/service_restart_pipeline.groovy|Create A Pipeline restarting a systemd service over SSH with status check
+linux/scripts/shell_lint_pipeline.groovy|Create A Pipeline validating shell scripts with ShellCheck before execution
+webhooks/github/pr_comment_status_pipeline.groovy|Create A Pipeline reporting build verification status back to GitHub
+webhooks/generic/webhook_payload_pipeline.groovy|Create A Pipeline parsing incoming webhook payload parameters
+observability/metrics/build_duration_pipeline.groovy|Create A Pipeline recording stage timings and build duration metrics
+observability/logs/masked_secrets_pipeline.groovy|Create A Pipeline ensuring sensitive credentials are masked in console logs
+agents/ephemeral/k8s_pod_template_pipeline.groovy|Create A Pipeline provisioning a dynamic Kubernetes pod agent for a build
+agents/ephemeral/sidecar_db_pipeline.groovy|Create A Pipeline running a database sidecar container during integration tests
+pipelines/stages/when_expression_pipeline.groovy|Create A Pipeline using when directives with branch, tag, and environment conditions
+pipelines/stages/allOf_anyOf_when_pipeline.groovy|Create A Pipeline combining when conditions with allOf and anyOf logic
+pipelines/stages/triggeredBy_when_pipeline.groovy|Create A Pipeline running a stage only when triggered by timer or user
+artifacts/archive/zip_dist_bundle_pipeline.groovy|Create A Pipeline packaging release files into a versioned archive
+artifacts/maven/maven_deploy_nexus_pipeline.groovy|Create A Pipeline deploying snapshot or release artifacts to a repository manager
+notifications/teams/teams_webhook_pipeline.groovy|Create A Pipeline posting structured build cards to a Teams webhook
+notifications/summary/build_description_pipeline.groovy|Create A Pipeline updating build display name and description dynamically
+scm/submodules/git_submodules_pipeline.groovy|Create A Pipeline initializing and updating Git submodules during checkout
+scm/tags/tag_checkout_pipeline.groovy|Create A Pipeline checking out a specific Git release tag for hotfix builds
+testing/unit/junit_report_pipeline.groovy|Create A Pipeline running test suites and failing on test regressions
+testing/integration/compose_smoke_pipeline.groovy|Create A Pipeline spinning up test services and tearing them down cleanly
+releases/promotions/promote_artifact_pipeline.groovy|Create A Pipeline promoting a verified build artifact from QA to staging
+pipelines/basic/minimal_echo_pipeline.groovy|Create A Clean starter Jenkinsfile with clear stage structure and comments
