@@ -23,7 +23,7 @@ jobs:
           /tmp/venv/bin/pip install --upgrade pip
           /tmp/venv/bin/pip install -U google-genai
 
-	  - name: Configure git and sync latest changes
+      - name: Configure git and sync latest changes
         run: |
           git config user.name "Your GitHub Name"
           git config user.email "your-verified-email@example.com"
