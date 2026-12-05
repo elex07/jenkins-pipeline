@@ -1,4 +1,3 @@
-pipelines/agents/label_node_pipeline.groovy|Create A Pipeline targeting a labeled Linux build agent node
 pipelines/agents/any_agent_pipeline.groovy|Create A Pipeline using flexible agent assignment across stages
 pipelines/stages/build_test_deploy_pipeline.groovy|Create A Multi-stage pipeline separating build, unit test, and deploy stages
 pipelines/stages/parallel_tests_pipeline.groovy|Create A Pipeline running unit and integration tests in parallel branches
