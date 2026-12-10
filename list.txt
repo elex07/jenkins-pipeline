@@ -1,4 +1,3 @@
-pipelines/credentials/secret_text_token_pipeline.groovy|Create A Pipeline injecting a secret API token as an environment variable
 pipelines/credentials/ssh_key_git_pipeline.groovy|Create A Pipeline using an SSH private key credential for Git operations
 pipelines/credentials/file_credential_pipeline.groovy|Create A Pipeline binding a secret config file into the workspace
 pipelines/notifications/post_status_pipeline.groovy|Create A Pipeline with post blocks for always, success, failure, and cleanup
