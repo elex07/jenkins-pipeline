@@ -1,4 +1,3 @@
-pipelines/credentials/ssh_key_git_pipeline.groovy|Create A Pipeline using an SSH private key credential for Git operations
 pipelines/credentials/file_credential_pipeline.groovy|Create A Pipeline binding a secret config file into the workspace
 pipelines/notifications/post_status_pipeline.groovy|Create A Pipeline with post blocks for always, success, failure, and cleanup
 pipelines/notifications/slack_alert_pipeline.groovy|Create A Pipeline sending build status notifications to a Slack channel
