@@ -1,4 +1,3 @@
-pipelines/credentials/file_credential_pipeline.groovy|Create A Pipeline binding a secret config file into the workspace
 pipelines/notifications/post_status_pipeline.groovy|Create A Pipeline with post blocks for always, success, failure, and cleanup
 pipelines/notifications/slack_alert_pipeline.groovy|Create A Pipeline sending build status notifications to a Slack channel
 pipelines/notifications/email_failure_pipeline.groovy|Create A Pipeline sending email alerts when a build fails
@@ -89,3 +88,6 @@ security/scanning/semgrep_code_scan_pipeline.groovy|Create A Pipeline executing 
 security/signing/cosign_container_sign_pipeline.groovy|Create A Pipeline signing container images with Cosign and verifying signatures before deployment
 pipelines/stages/nested_parallel_stages_pipeline.groovy|Create A Nested parallel stages block inside a declarative pipeline execution flow
 security/secrets/vault_secret_injection_pipeline.groovy|Create A Pipeline injecting HashiCorp Vault secrets securely into environment variables
+security/scanning/owasp_zap_scan_pipeline.groovy|Create An Automated Dynamic Application Security Testing Pipeline With OWASP ZAP
+security/scanning/snyk_container_scan_pipeline.groovy|Create A Pipeline scanning container images for vulnerabilities using Snyk
+security/scanning/aqua_sec_scanner_pipeline.groovy|Create A Pipeline executing Aqua security container scanning for compliance validation
