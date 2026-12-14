@@ -1,4 +1,3 @@
-pipelines/notifications/slack_alert_pipeline.groovy|Create A Pipeline sending build status notifications to a Slack channel
 pipelines/notifications/email_failure_pipeline.groovy|Create A Pipeline sending email alerts when a build fails
 pipelines/artifacts/archive_junit_pipeline.groovy|Create A Pipeline archiving build artifacts and publishing JUnit test results
 pipelines/artifacts/stash_unstash_pipeline.groovy|Create A Pipeline stashing compiled binaries and unstashing on another agent
@@ -91,3 +90,4 @@ security/scanning/owasp_zap_scan_pipeline.groovy|Create An Automated Dynamic App
 security/scanning/snyk_container_scan_pipeline.groovy|Create A Pipeline scanning container images for vulnerabilities using Snyk
 security/scanning/aqua_sec_scanner_pipeline.groovy|Create A Pipeline executing Aqua security container scanning for compliance validation
 notifications/pagerduty/pagerduty_incident_pipeline.groovy|Create A Pipeline with PagerDuty incident trigger integration for critical deployment failures
+security/secrets/cyberark_credential_pipeline.groovy|Create A Pipeline integrating CyberArk Conjur secrets provider for dynamic credential retrieval
