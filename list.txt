@@ -1,4 +1,3 @@
-pipelines/artifacts/archive_junit_pipeline.groovy|Create A Pipeline archiving build artifacts and publishing JUnit test results
 pipelines/artifacts/stash_unstash_pipeline.groovy|Create A Pipeline stashing compiled binaries and unstashing on another agent
 pipelines/artifacts/fingerprint_builds_pipeline.groovy|Create A Pipeline fingerprinting artifacts to track upstream and downstream builds
 pipelines/triggers/scm_poll_pipeline.groovy|Create A Pipeline configured with periodic SCM polling triggers
@@ -91,3 +90,4 @@ security/scanning/aqua_sec_scanner_pipeline.groovy|Create A Pipeline executing A
 notifications/pagerduty/pagerduty_incident_pipeline.groovy|Create A Pipeline with PagerDuty incident trigger integration for critical deployment failures
 security/secrets/cyberark_credential_pipeline.groovy|Create A Pipeline integrating CyberArk Conjur secrets provider for dynamic credential retrieval
 security/signing/sigstore_sign_pipeline.groovy|Create A Pipeline signing container images and artifacts using Sigstore and Cosign
+security/secrets/azure_key_vault_pipeline.groovy|Create A Pipeline injecting secrets from Azure Key Vault into deployment stages
